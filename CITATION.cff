@@ -1,0 +1,89 @@
+cff-version: 1.2.0
+message: "If you use RIPPLE, please cite the paper below."
+type: software
+title: "RIPPLE: video annotation and motion-guided sparse-correction point tracking for biological microscopy"
+authors:
+  - family-names: Zimianitis
+    given-names: Leonidas
+    affiliation: "Old Dominion University"
+  - family-names: Thenahandi
+    given-names: Pasindu
+  - family-names: Buckhalter
+    given-names: Kai
+  - family-names: Jayakody
+    given-names: Dineth
+    affiliation: "Old Dominion University"
+  - family-names: Kimura
+    given-names: "Julian O."
+  - family-names: Liang
+    given-names: Xinyue
+  - family-names: Cunningham
+    given-names: Karen
+  - family-names: Ahmad
+    given-names: Azeem
+  - family-names: Ahluwalia
+    given-names: "Balpreet S."
+  - family-names: Jayarathna
+    given-names: Sampath
+  - family-names: Chrisochoides
+    given-names: Nikos
+  - family-names: Weissbourd
+    given-names: Brandon
+  - family-names: Wadduwage
+    given-names: "Dushan N."
+    orcid: "https://orcid.org/0000-0002-0689-9454"
+    affiliation: "Old Dominion University"
+    email: dwadduwa@odu.edu
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/wadduwagelab/ripple"
+url: "https://huggingface.co/spaces/Le0nZim/ripple-demo"
+abstract: >-
+  RIPPLE is a hybrid Java/Python application for video annotation and particle
+  tracking in biological microscopy. A motion-guided sparse-correction engine
+  lets a user fix a small number of frames and propagates those corrections,
+  giving expert-quality point tracks across diverse microscopy regimes. The
+  repository also contains the analysis code that reproduces the paper's
+  figures and tables.
+keywords:
+  - point tracking
+  - microscopy
+  - video annotation
+  - particle tracking
+  - human-in-the-loop
+  - bioimage analysis
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zimianitis
+      given-names: Leonidas
+    - family-names: Thenahandi
+      given-names: Pasindu
+    - family-names: Buckhalter
+      given-names: Kai
+    - family-names: Jayakody
+      given-names: Dineth
+    - family-names: Kimura
+      given-names: "Julian O."
+    - family-names: Liang
+      given-names: Xinyue
+    - family-names: Cunningham
+      given-names: Karen
+    - family-names: Ahmad
+      given-names: Azeem
+    - family-names: Ahluwalia
+      given-names: "Balpreet S."
+    - family-names: Jayarathna
+      given-names: Sampath
+    - family-names: Chrisochoides
+      given-names: Nikos
+    - family-names: Weissbourd
+      given-names: Brandon
+    - family-names: Wadduwage
+      given-names: "Dushan N."
+      orcid: "https://orcid.org/0000-0002-0689-9454"
+  title: "Motion-guided sparse correction enables expert-quality point tracking across diverse microscopy regimes"
+  journal: "arXiv preprint"
+  year: 2026
+  doi: 10.48550/arXiv.2605.29220
+  url: "https://arxiv.org/abs/2605.29220"
